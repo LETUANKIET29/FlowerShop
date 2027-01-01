@@ -24,4 +24,4 @@ A Java Servlet/JSP learning project for an online ornamental-plant shop. It cont
 
 ## Validation and status
 
-Source inspection and XML parsing completed on 2027-01-01 (`build.xml`, NetBeans project, web deployment descriptor). A fresh WAR build and application test were not performed because the required NetBeans/Ant/Tomcat runtime and database fixture are unavailable. No database or mail operation was run. This is a legacy coursework project.
+Source inspection and XML parsing completed on 2027-01-01 (`build.xml`, NetBeans project, web deployment descriptor). All 39 Java source files compiled successfully with Temurin JDK 17, `javac --release 8 -proc:none` and verified Java EE dependencies from Maven Central. This validates Java compilation only. A fresh WAR build and application test were not performed because the required NetBeans/Tomcat runtime and database fixture are unavailable. No database or mail operation was run. This is a legacy coursework project.
